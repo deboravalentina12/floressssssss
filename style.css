@@ -1,0 +1,109 @@
+body {
+    background-color: #f7f6ef;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+
+.navbar {
+    background-color: #526b50;
+    padding: 18px;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+
+.apresentacao {
+    padding: 50px 15px 30px;
+}
+
+.apresentacao h1 {
+    color: #526b50;
+    font-weight: bold;
+}
+
+.apresentacao p {
+    color: #666;
+    font-size: 17px;
+}
+
+
+.cadastro {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    margin: 20px auto 50px;
+    max-width: 950px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.texto-lateral {
+    text-align: center;
+    padding: 25px;
+}
+
+.texto-lateral h2 {
+    color: #526b50;
+    margin-top: 15px;
+}
+
+.texto-lateral p {
+    color: #777;
+}
+
+.flor-icon {
+    font-size: 65px;
+    color: #819879;
+}
+
+.form-control {
+    padding: 12px;
+    border: 1px solid #d5ddcf;
+}
+
+.form-control:focus {
+    border-color: #819879;
+    box-shadow: 0 0 5px #b6c7ae;
+}
+
+.btn-cadastrar {
+    background-color: #526b50;
+    color: white;
+    padding: 12px;
+    border: none;
+}
+
+.btn-cadastrar:hover {
+    background-color: #3d553b;
+    color: white;
+}
+
+
+footer {
+    background-color: #526b50;
+    color: white;
+    padding: 30px 10px;
+}
+
+footer p {
+    margin: 7px;
+}
+
+
+@media (max-width: 768px) {
+    .cadastro {
+        padding: 20px;
+    }
+
+    .texto-lateral {
+        margin-bottom: 20px;
+    }
+
+    .navbar-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
